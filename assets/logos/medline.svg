@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MedLine Analytics">
+  <!-- Healthcare analytics: rising bars with a pulse line running through them -->
+  <rect width="100" height="100" rx="22" fill="#0A0A0A"/>
+  <g fill="#F2F0EA">
+    <rect x="24" y="56" width="12" height="22" rx="2"/>
+    <rect x="44" y="44" width="12" height="34" rx="2"/>
+    <rect x="64" y="30" width="12" height="48" rx="2"/>
+  </g>
+  <path d="M18 46h14l6-14 8 26 7-18h29" fill="none" stroke="#5BBF5A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

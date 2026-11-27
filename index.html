@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abaan's Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="description" content="Portfolio of Abaan Arakkal: software developer (Android and Kotlin) based in Sharjah, UAE, with a background in technical media and video.">
+  <!-- link previews (linkedin, whatsapp, slack, x, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abaan's Portfolio">
+  <meta property="og:title" content="Abaan's Portfolio">
+  <meta property="og:description" content="Portfolio of Abaan Arakkal: software developer (Android and Kotlin) based in Sharjah, UAE, with a background in technical media and video.">
+  <meta property="og:url" content="https://abaanarkl.com/">
+  <meta property="og:image" content="https://abaanarkl.com/assets/og/home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abaan's Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abaanarkl.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <!-- translation fonts, subset to just the characters the headline uses -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Tiro+Devanagari+Hindi&family=ZCOOL+XiaoWei&display=swap&text=.%3F%D8%9F%D8%A7%D8%A8%D8%AF%D8%B1%D8%B4%D8%B9%D9%83%D9%84%D9%85%D9%86%D9%87%D9%88%D9%8A%D9%8B%E0%A4%82%E0%A4%88%E0%A4%95%E0%A4%9A%E0%A4%9C%E0%A4%9F%E0%A4%A4%E0%A4%A5%E0%A4%A8%E0%A4%AA%E0%A4%AC%E0%A4%AE%E0%A4%B0%E0%A4%B2%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%BF%E0%A5%87%E0%A5%88%E0%A5%8B%E0%A5%8D%E0%A5%A4%E3%80%82%E4%B8%80%E4%BB%AC%E5%90%97%E5%AE%83%E6%88%91%E6%89%93%E6%9C%89%E7%9B%AE%E8%B5%B7%E9%80%A0%E9%A1%B9%EF%BC%9F">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <!-- Corner labels, poster style -->
+  <header class="nav">
+    <nav class="nav__links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: torn concentric rings -->
+    <section class="hero" aria-label="Intro">
+      <img class="hero__portrait" src="assets/portrait.jpg" alt="" onerror="this.remove()">
+      <svg class="hero__rings" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <!-- fixed to the visible square (+ a small margin): Safari on iPhone/iPad refuses to
+               draw a filter bigger than ~4096 device px, and a %-based region grows with the rings -->
+          <filter id="tear" filterUnits="userSpaceOnUse" x="-30" y="-30" width="1060" height="1060">
+            <feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="7" result="warp"/>
+            <feDisplacementMap in="SourceGraphic" in2="warp" scale="90" xChannelSelector="R" yChannelSelector="G" result="warped"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="1" seed="3" result="grain"/>
+            <feDisplacementMap in="warped" in2="grain" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+          </filter>
+        </defs>
+        <g filter="url(#tear)">
+          <g id="rings"></g>
+        </g>
+      </svg>
+      <canvas class="hero__canvas" aria-hidden="true" style="display:none"></canvas>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <h1 class="hero__title">
+        <span class="line"><span>Abaan</span></span>
+        <span class="line"><span><em>Arakkal</em></span></span>
+      </h1>
+      <!-- sits on the calm faded strip at the bottom of the hero, so it always reads -->
+      <p class="hero__foot">
+        <span>software developer · android &amp; kotlin</span>
+        <span class="hero__scroll">(scroll)</span>
+        <span>based in sharjah, uae · open to roles &amp; relocation</span>
+      </p>
+    </section>
+
+    <!-- TYPE WALL -->
+    <section class="wall" aria-label="What I do">
+      <p class="label">(01) What I do</p>
+      <div class="wall__rows">
+        <div class="wall__row" data-speed="1"><div class="wall__track">Software <em>Kotlin</em> Java Python Swift</div></div>
+        <div class="wall__row" data-speed="-1"><div class="wall__track">Networks <em>Video</em> Infrastructure Android iOS</div></div>
+        <div class="wall__row" data-speed="1.3"><div class="wall__track">Cinematography <em>Databases</em> Git PowerApps</div></div>
+        <div class="wall__row" data-speed="-0.8"><div class="wall__track">Editing <em>Cisco</em> MySQL MongoDB HTML5</div></div>
+        <div class="wall__row" data-speed="1.1"><div class="wall__track">Troubleshooting <em>Leadership</em> Communication</div></div>
+      </div>
+    </section>
+
+    <!-- ABOUT: a still, editorial spread — a big intro beside a photo, then the experience as a paragraph -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__spread">
+        <div class="about__lead">
+          <p class="label label--light" id="about-title">(02) About</p>
+          <h2 class="about__intro">hello. i'm abaan, a computer science graduate who works where <em>code</em> meets the <em>camera.</em></h2>
+        </div>
+        <!-- your photo: save it as assets/about/abaan.jpg (portrait, about 4:5). until then an empty frame shows -->
+        <div class="about__photo-wrap">
+          <figure class="about__photo">
+            <span class="about__photo-empty">your photo</span>
+            <img src="assets/about/abaan.jpg" alt="abaan arakkal" onerror="this.remove()">
+          </figure>
+          <!-- your signature (assets/about/signature.png). the pen paths below trace it in
+               writing order; main.js draws them as a mask so the ink appears stroke by stroke -->
+          <svg class="sign" viewBox="27 23 655 264" role="img" aria-label="signed, abaan">
+            <defs>
+              <mask id="sign-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="698" height="360">
+                <path class="sign__pen" pathLength="1" d="M40 245L100 205L150 168L168 150L150 160L105 178L70 160L65 130L100 92L145 95L175 120L228 38L168 248"/>
+                <path class="sign__pen" pathLength="1" d="M262 55L200 207L225 168L250 200L280 162L297 200L325 167L345 198L370 150L388 195L410 150L428 190L445 152L500 160L445 178L400 215L332 260L360 260L450 240L608 215"/>
+                <path class="sign__pen" pathLength="1" d="M633 218L637 220"/>
+                <path class="sign__pen" pathLength="1" d="M663 218L667 220"/>
+              </mask>
+            </defs>
+            <image href="assets/about/signature.png" x="27" y="23" width="655" height="264" mask="url(#sign-mask)"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- what i do + experience, as one plain paragraph -->
+      <div class="news">
+        <p class="label label--light">experience</p>
+        <p class="news__body">i build apps in java, kotlin and python, design networks, and keep the tech running on live film sets, where nothing is allowed to go down. right now i'm a freelance <em>technical media specialist</em> with filmcrew in sharjah, keeping media servers, power backup and fast network links running on set. before that i spent over a year as <em>videographer &amp; manager</em> at flyr media, directing shoots, editing in davinci resolve and capcut pro, and turning client briefs into finished films. i completed my bsc (hons) computer science at the university of west london, rak campus, in may 2026. i learn fast, fix things on the fly, and i'm looking for a team to build with.</p>
+      </div>
+
+      <dl class="facts">
+        <div class="fact"><dt>degree</dt><dd>computer science</dd></div>
+        <div class="fact"><dt>on set since</dt><dd>2024</dd></div>
+        <div class="fact"><dt>based in</dt><dd>uae</dd></div>
+        <div class="fact"><dt>writes</dt><dd>java, kotlin, python</dd></div>
+        <div class="fact"><dt>cv</dt><dd><a class="cv-link" href="assets/abaan-arakkal-cv.pdf" download>download <span aria-hidden="true">↓</span></a></dd></div>
+      </dl>
+    </section>
+
+    <!-- WORK INDEX -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__head">
+        <p class="label" id="work-title">(03) Selected work</p>
+        <p class="label">2024 — 2026</p>
+      </div>
+      <ol class="work__list">
+        <li><a class="project" href="clearspace.html" data-tone="#F2F0EA" data-logo="assets/logos/clearspace.svg" data-label="view case study →">
+          <span class="project__num">01</span>
+          <img class="project__logo" src="assets/logos/clearspace.svg" alt="">
+          <span class="project__title">Clear<em>Space</em></span>
+          <span class="project__meta">Gamified focus app · Kotlin, Jetpack Compose</span>
+          <span class="project__year">2026</span>
+        </a></li>
+        <li><a class="project" href="buildyourrig.html" data-tone="#F2B53A" data-logo="assets/logos/buildyourrig.svg" data-label="view case study →">
+          <span class="project__num">02</span>
+          <img class="project__logo" src="assets/logos/buildyourrig.svg" alt="">
+          <span class="project__title">Build<em>Your</em>Rig</span>
+          <span class="project__meta">PC parts configurator · Team web platform</span>
+          <span class="project__year">2025</span>
+        </a></li>
+        <li><a class="project" href="globalnetwork.html" data-tone="#5BBF5A" data-logo="assets/logos/globalnetwork.svg" data-label="view case study →">
+          <span class="project__num">03</span>
+          <img class="project__logo" src="assets/logos/globalnetwork.svg" alt="">
+          <span class="project__title">Global <em>Network</em></span>
+          <span class="project__meta">Enterprise network design · Cisco Packet Tracer</span>
+          <span class="project__year">2024</span>
+        </a></li>
+        <li><a class="project" href="wrap.html" data-tone="#6EE7A8" data-logo="assets/logos/wrap-dark.svg" data-label="view case study →">
+          <span class="project__num">04</span>
+          <img class="project__logo" src="assets/logos/wrap-mark.svg" alt="">
+          <span class="project__title"><em>Wrap</em></span>
+          <span class="project__meta">Jobs, hours &amp; pay for film crews · Kotlin Multiplatform</span>
+          <span class="project__year">2026</span>
+        </a></li>
+        <li><a class="project" href="kadro.html" data-tone="#F2B53A" data-logo="assets/logos/kadro.svg" data-label="view case study →">
+          <span class="project__num">05</span>
+          <img class="project__logo" src="assets/logos/kadro.svg" alt="">
+          <span class="project__title">Kad<em>ro</em></span>
+          <span class="project__meta">Offline iPad photo portfolio · SwiftUI</span>
+          <span class="project__year">2026</span>
+        </a></li>
+        <li><a class="project" href="medline.html" data-tone="#5BBF5A" data-logo="assets/logos/medline.svg" data-label="view case study →">
+          <span class="project__num">06</span>
+          <img class="project__logo" src="assets/logos/medline.svg" alt="">
+          <span class="project__title">Med<em>Line</em></span>
+          <span class="project__meta">Healthcare data analytics · SQL, R, Python, MongoDB</span>
+          <span class="project__year">2026</span>
+        </a></li>
+      </ol>
+      <div class="preview" aria-hidden="true">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <filter id="tear-sm" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="2" seed="11" result="w"/>
+              <feDisplacementMap in="SourceGraphic" in2="w" scale="40" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+          </defs>
+          <rect width="400" height="500" fill="#0A0A0A"/>
+          <g filter="url(#tear-sm)" fill="none" class="preview__rings">
+            <circle cx="200" cy="250" r="120"/><circle cx="200" cy="250" r="165"/>
+            <circle cx="200" cy="250" r="210"/><circle cx="200" cy="250" r="255"/>
+            <circle cx="200" cy="250" r="300"/><circle cx="200" cy="250" r="345"/>
+          </g>
+        </svg>
+        <img class="preview__logo" src="assets/logos/clearspace.svg" alt="">
+        <span class="preview__label">View on GitHub ↗</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="label label--light">(04) Contact</p>
+      <!-- hovering the english words cycles through 6 translations (tap to step on phones).
+           Every layer shares the english size, line pitch and tracking; the yellow word is "build". -->
+      <h2 class="contact__title" id="contact-title">
+        <span class="contact__en">
+          <span class="l">got a project?</span>
+          <span class="l">let's <em>build</em> it</span>
+          <span class="l">together.</span>
+        </span>
+        <!-- malayalam. FML-TT Aswathi is a legacy (pre-Unicode) font: these Latin characters ARE
+             the malayalam glyphs in that font's ML-TT keymap. Do not lowercase or "fix" them.
+             Reads: ഒരു പ്രോജക്റ്റ് ഉണ്ടോ? / നമുക്ക് ഒരുമിച്ച് / നിർമ്മിക്കാം. -->
+        <span class="contact__alt contact__ml" data-lang="ml" aria-hidden="true">
+          <span class="l">Hcp t{]mPIv&#193;v Dt&#233;m?</span>
+          <span class="l">&#92;ap&#161;v Hcpan&#168;v</span>
+          <span class="l"><em>&#92;n&#192;&#189;n&#161;mw.</em></span>
+        </span>
+        <span class="contact__alt" data-lang="es" lang="es" aria-hidden="true">
+          <span class="l">¿tienes un proyecto?</span>
+          <span class="l"><em>construyámoslo</em></span>
+          <span class="l">juntos.</span>
+        </span>
+        <span class="contact__alt" data-lang="fr" lang="fr" aria-hidden="true">
+          <span class="l">un projet en tête&#160;?</span>
+          <span class="l"><em>construisons-le</em></span>
+          <span class="l">ensemble.</span>
+        </span>
+        <span class="contact__alt" data-lang="ar" lang="ar" dir="rtl" aria-hidden="true">
+          <span class="l">لديك مشروع؟</span>
+          <span class="l"><em>لنبنيه</em></span>
+          <span class="l">معاً.</span>
+        </span>
+        <span class="contact__alt" data-lang="hi" lang="hi" aria-hidden="true">
+          <span class="l">कोई प्रोजेक्ट है?</span>
+          <span class="l">चलो साथ मिलकर</span>
+          <span class="l"><em>बनाते</em> हैं।</span>
+        </span>
+        <span class="contact__alt" data-lang="zh" lang="zh-Hans" aria-hidden="true">
+          <span class="l">有项目吗？</span>
+          <span class="l">我们一起</span>
+          <span class="l"><em>打造</em>它。</span>
+        </span>
+      </h2>
+      <a class="contact__mail" href="mailto:abaanabd@gmail.com" aria-label="email abaanabd@gmail.com">abaanabd <em>at</em> gmail <em>dot</em> com <span aria-hidden="true">↗</span></a>
+      <!-- Hand-drawn social doodles. #scribble wobbles the lines; #scribble-boil makes them "boil" on hover -->
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <filter id="scribble">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+        <filter id="scribble-boil">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n">
+            <animate attributeName="seed" values="4;9;15" dur=".36s" calcMode="discrete" repeatCount="indefinite"/>
+          </feTurbulence>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </svg>
+      <!-- social doodles drift around the contact section and bounce off its edges (DVD style) -->
+      <nav class="bounce" aria-label="Social links">
+      <ul>
+        <li><a href="https://github.com/abncore" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg class="doodle" viewBox="0 0 64 64" aria-hidden="true">
+            <!-- a cat-ish octo head with wiggly legs -->
+            <path d="M14 38c-2-9 1-16 6-19l-2-10 9 6c3-1 8-1 11 0l9-6-2 10c5 3 8 10 6 19-2 6-10 9-18 9s-17-3-19-9z"/>
+            <path d="M25 31v3M39 31v3"/>
+            <path d="M29 39c2 2 4 2 6 0"/>
+            <path d="M8 33l8 2M8 40l8-1M56 33l-8 2M56 40l-8-1"/>
+            <path d="M24 47c-1 4-4 6-7 6M32 48c0 4 0 6 1 9M40 47c1 4 4 6 7 6"/>
+          </svg>
+        </a></li>
+        <li><a href="https://www.linkedin.com/in/abaan-arakkal-12bb19333/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg class="doodle" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M11 13c9-3 33-3 42-1 3 10 3 31 1 40-10 3-33 3-43 1-3-10-3-30 0-40z"/>
+            <path d="M22 22.5c0-1 1.5-1 1.5 0s-1.5 1-1.5 0z"/>
+            <path d="M22.5 30v16"/>
+            <path d="M31 46V30M31 36c2-6 14-8 14 2v8"/>
+          </svg>
+        </a></li>
+        <li><a href="https://www.instagram.com/storiesbyabaan/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg class="doodle" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M20 10c8-2 18-2 25 0 7 2 9 7 9 13 1 7 1 13 0 19-1 7-5 11-12 12-7 1-15 1-22 0-7-1-10-6-10-12-1-7-1-13 0-19 1-7 4-11 10-13z"/>
+            <path d="M32 22c7 0 10 5 10 10s-4 10-10 10-10-4-10-10 4-10 10-10z"/>
+            <path d="M44 17c1-1 3 0 2 1s-3 0-2-1z"/>
+          </svg>
+        </a></li>
+      </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Abaan Siddique Arakkal</span>
+    <span class="footer__credit">Designed and developed by abncore</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

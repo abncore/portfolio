@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClearSpace — Abaan's Portfolio</title>
+  <meta name="description" content="ClearSpace: a minimalist, gamified Android focus app built with Kotlin and Jetpack Compose.">
+  <!-- link previews (linkedin, whatsapp, slack, x, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abaan's Portfolio">
+  <meta property="og:title" content="ClearSpace — Abaan's Portfolio">
+  <meta property="og:description" content="ClearSpace: a minimalist, gamified Android focus app built with Kotlin and Jetpack Compose.">
+  <meta property="og:url" content="https://abaanarkl.com/clearspace.html">
+  <meta property="og:image" content="https://abaanarkl.com/assets/og/clearspace.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ClearSpace — Abaan's Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abaanarkl.com/clearspace.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="case">
+
+  <header class="case__nav">
+    <a href="index.html#work">← all work</a>
+    <a href="https://github.com/abncore/ClearSpace-UWL" target="_blank" rel="noopener">view on github ↗</a>
+  </header>
+
+  <main>
+    <section class="case__intro">
+      <p class="label">(01) project · 2026</p>
+      <div class="case__title-row">
+        <img class="case__logo" src="assets/logos/clearspace.svg" alt="">
+        <h1 class="case__title">clear<em>space</em></h1>
+      </div>
+      <p class="case__lede">a minimalist, gamified focus app that cuts out digital distractions and turns deep work into something you want to keep doing.</p>
+      <dl class="case__meta">
+        <div><dt>role</dt><dd>design &amp; development</dd></div>
+        <div><dt>platform</dt><dd>android</dd></div>
+        <div><dt>stack</dt><dd>kotlin, jetpack compose</dd></div>
+        <div><dt>architecture</dt><dd>mvvm, coroutines</dd></div>
+      </dl>
+    </section>
+
+    <section class="case__body">
+      <div class="case__block">
+        <h2>the problem</h2>
+        <p>phones are built to pull attention away. starting a focused work session is easy; staying in it is the hard part. clearspace makes staying focused feel like progress, not punishment.</p>
+      </div>
+      <div class="case__block">
+        <h2>what i built</h2>
+        <p>a focus terminal with a strict black-and-white, industrial look. it tracks focus in real time and uses local game mechanics to reward sticking with a session. built as a native android app in kotlin with jetpack compose, structured with mvvm so the interface and the app's state stay cleanly separated.</p>
+      </div>
+      <div class="case__block">
+        <h2>key details</h2>
+        <ol class="case__list">
+          <li><span>01</span><div><strong>a clean reset</strong>a full "state-zero" reset that wipes saved data safely, clears the app's history and cold-boots back to the start screen without crashing.</div></li>
+          <li><span>02</span><div><strong>a first-run guard</strong>new installs (and fresh resets) must finish a 6-step interactive tutorial before the dashboard unlocks.</div></li>
+          <li><span>03</span><div><strong>smooth timers</strong>countdown loops run on kotlin coroutines, so the interface never freezes while a session is running.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <a class="case__next" href="buildyourrig.html">
+      <span class="label">next project</span>
+      <span class="case__next-title">build<em>your</em>rig →</span>
+    </a>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Abaan Siddique Arakkal</span>
+    <span class="footer__credit">Designed and developed by abncore</span>
+  </footer>
+</body>
+</html>

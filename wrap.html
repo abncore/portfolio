@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wrap — Abaan's Portfolio</title>
+  <meta name="description" content="Wrap: jobs, hours and payments for film-set freelancers. An offline Android and iPhone app built with Kotlin Multiplatform.">
+  <!-- link previews (linkedin, whatsapp, slack, x, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abaan's Portfolio">
+  <meta property="og:title" content="Wrap — Abaan's Portfolio">
+  <meta property="og:description" content="Wrap: jobs, hours and payments for film-set freelancers. An offline Android and iPhone app built with Kotlin Multiplatform.">
+  <meta property="og:url" content="https://abaanarkl.com/wrap.html">
+  <meta property="og:image" content="https://abaanarkl.com/assets/og/wrap.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wrap — Abaan's Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abaanarkl.com/wrap.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="case">
+
+  <header class="case__nav">
+    <a href="index.html#work">← all work</a>
+    <a href="https://github.com/abncore/wrap" target="_blank" rel="noopener">view on github ↗</a>
+  </header>
+
+  <main>
+    <section class="case__intro">
+      <p class="label">(04) project · 2026</p>
+      <div class="case__title-row">
+        <img class="case__logo" src="assets/logos/wrap-mark.svg" alt="">
+        <h1 class="case__title"><em>wrap</em></h1>
+      </div>
+      <p class="case__lede">jobs, hours and payments for film-set freelancers: bookings, time on set, late payments and what you actually kept, offline on your phone.</p>
+      <dl class="case__meta">
+        <div><dt>role</dt><dd>design &amp; development</dd></div>
+        <div><dt>platform</dt><dd>android 8+ &amp; ios 16+</dd></div>
+        <div><dt>stack</dt><dd>kotlin multiplatform, compose multiplatform</dd></div>
+        <div><dt>data</dt><dd>offline, no account</dd></div>
+      </dl>
+    </section>
+
+    <!-- real screenshots from the wrap repo (made-up demo data) -->
+    <div class="case__shots-wrap">
+      <section class="case__shots" aria-label="Screenshots">
+        <figure class="shot">
+          <img src="assets/projects/wrap/android.png" alt="Wrap home screen on Android: earned all time, owed to you, received this month, overdue, and the next booking" width="540" height="1130" loading="lazy">
+          <figcaption>android · light</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/projects/wrap/iphone.png" alt="Wrap home screen on iPhone in dark mode, showing the same money summary and next booking" width="540" height="1072" loading="lazy">
+          <figcaption>iphone · dark</figcaption>
+        </figure>
+      </section>
+      <p class="case__shots-note">demo data</p>
+    </div>
+
+    <section class="case__body">
+      <div class="case__block">
+        <h2>the problem</h2>
+        <p>freelance crew work day to day for many productions, and the money side gets messy fast: different rates, overtime, kit rental, invoices, and clients who pay 60 days late. i work on film sets myself, so i built the tool i wanted.</p>
+      </div>
+      <div class="case__block">
+        <h2>what i built</h2>
+        <p>one app for android and iphone that keeps every job, hour and payment in one place, works with no account and no internet, and does the maths. it's built with kotlin multiplatform and compose multiplatform, so both phones share the same code, and the money rules live in a shared, unit-tested module.</p>
+      </div>
+      <div class="case__block">
+        <h2>key details</h2>
+        <ol class="case__list">
+          <li><span>01</span><div><strong>home at a glance</strong>what you're owed, what came in this month, overdue jobs, today's job with clock in / clock out, and your next booking.</div></li>
+          <li><span>02</span><div><strong>money that adds up</strong>day, half-day, hourly and fixed rates, overtime, kit, expenses and vat, with each job moving from upcoming to unpaid to paid on its own.</div></li>
+          <li><span>03</span><div><strong>chase late payments</strong>one tap sends a polite whatsapp reminder of exactly what's owed.</div></li>
+          <li><span>04</span><div><strong>reports</strong>a year report with csv export for your accountant, client performance, and who owes you, grouped by how late.</div></li>
+        </ol>
+        <ul class="case__tags" aria-label="Android extras">
+          <li>pdf invoices</li><li>receipt photos</li><li>reminders</li><li>home-screen widget</li><li>app lock</li><li>calendar sync</li><li>backup &amp; restore</li>
+        </ul>
+      </div>
+    </section>
+
+    <a class="case__next" href="kadro.html">
+      <span class="label">next project</span>
+      <span class="case__next-title">kad<em>ro</em> →</span>
+    </a>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Abaan Siddique Arakkal</span>
+    <span class="footer__credit">Designed and developed by abncore</span>
+  </footer>
+  <script>
+    // photo protection: no right-click / long-press menu or dragging on the screenshots
+    document.addEventListener("contextmenu", (e) => { if (e.target.closest(".shot")) e.preventDefault(); });
+    document.addEventListener("dragstart", (e) => { if (e.target.closest(".shot")) e.preventDefault(); });
+  </script>
+</body>
+</html>

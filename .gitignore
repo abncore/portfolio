@@ -1,0 +1,8 @@
+# the manual netlify-drop copy; built from the files here
+dist/
+# local editor / tool settings
+.claude/
+# os junk
+.DS_Store
+Thumbs.db
+desktop.ini

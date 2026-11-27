@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Kadro">
+  <!-- Kadro = frame: viewfinder corners around an aperture -->
+  <rect width="100" height="100" rx="22" fill="#0A0A0A"/>
+  <g fill="none" stroke="#F2F0EA" stroke-width="5" stroke-linecap="square">
+    <path d="M22 36V22h14M64 22h14v14M78 64v14H64M36 78H22V64"/>
+  </g>
+  <circle cx="50" cy="50" r="14" fill="none" stroke="#F2B53A" stroke-width="5"/>
+  <circle cx="50" cy="50" r="4" fill="#F2B53A"/>
+</svg>

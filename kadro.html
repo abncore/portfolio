@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kadro — Abaan's Portfolio</title>
+  <meta name="description" content="Kadro: an offline iPad portfolio app for photographers, built with SwiftUI.">
+  <!-- link previews (linkedin, whatsapp, slack, x, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abaan's Portfolio">
+  <meta property="og:title" content="Kadro — Abaan's Portfolio">
+  <meta property="og:description" content="Kadro: an offline iPad portfolio app for photographers, built with SwiftUI.">
+  <meta property="og:url" content="https://abaanarkl.com/kadro.html">
+  <meta property="og:image" content="https://abaanarkl.com/assets/og/kadro.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kadro — Abaan's Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://abaanarkl.com/kadro.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="case">
+
+  <header class="case__nav">
+    <a href="index.html#work">← all work</a>
+    <a href="https://github.com/abncore/kadro-ios" target="_blank" rel="noopener">view on github ↗</a>
+  </header>
+
+  <main>
+    <section class="case__intro">
+      <p class="label">(05) project · 2026</p>
+      <div class="case__title-row">
+        <img class="case__logo" src="assets/logos/kadro.svg" alt="">
+        <h1 class="case__title">kad<em>ro</em></h1>
+      </div>
+      <p class="case__lede">an ipad portfolio for photographers, made to show work to clients face to face, fully offline.</p>
+      <dl class="case__meta">
+        <div><dt>role</dt><dd>design &amp; development</dd></div>
+        <div><dt>platform</dt><dd>ipad</dd></div>
+        <div><dt>stack</dt><dd>swift, swiftui</dd></div>
+        <div><dt>architecture</dt><dd>mvvm, offline-first</dd></div>
+      </dl>
+    </section>
+
+    <section class="case__body">
+      <div class="case__block">
+        <h2>the problem</h2>
+        <p>photographers often show their portfolio in person, in client meetings with no reliable internet, and they need to hide private shoots while doing it. websites and photo apps aren't made for that moment.</p>
+      </div>
+      <div class="case__block">
+        <h2>what i built</h2>
+        <p>a native ipad app in swiftui where photographers build their portfolio inside the app: categories like cars, weddings and portraits, albums inside them, and photos imported straight from the ipad. no rebuilding the app to add new work, and no internet needed.</p>
+      </div>
+      <div class="case__block">
+        <h2>key details</h2>
+        <ol class="case__list">
+          <li><span>01</span><div><strong>client mode</strong>hide selected albums behind a passcode before handing the ipad over, and switch it on or off any time.</div></li>
+          <li><span>02</span><div><strong>made for showing</strong>a full-screen viewer with swipe and zoom, album covers, favourites, and light and dark mode.</div></li>
+          <li><span>03</span><div><strong>offline-first storage</strong>album details are saved as json and images stay in the ipad's own storage, so everything works without a connection.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <a class="case__next" href="medline.html">
+      <span class="label">next project</span>
+      <span class="case__next-title">med<em>line</em> →</span>
+    </a>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Abaan Siddique Arakkal</span>
+    <span class="footer__credit">Designed and developed by abncore</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- pointing hand for links: white hand, black outline, soft drop shadow. hotspot: 12 4 -->
+  <g transform="translate(.7 1)" opacity=".22">
+    <path d="M10 5.6a2 2 0 0 1 4 0V12a2 2 0 0 1 4 0v1a1.8 1.8 0 0 1 3.6 0v1.4a1.8 1.8 0 0 1 3.6 0V20c0 4.4-3.3 8-7.6 8h-1.5c-2.4 0-4.5-1.3-5.8-3.2L7.4 20.4a1.7 1.7 0 0 1 2.6-2.1z" fill="#000"/>
+  </g>
+  <path d="M10 5.6a2 2 0 0 1 4 0V12a2 2 0 0 1 4 0v1a1.8 1.8 0 0 1 3.6 0v1.4a1.8 1.8 0 0 1 3.6 0V20c0 4.4-3.3 8-7.6 8h-1.5c-2.4 0-4.5-1.3-5.8-3.2L7.4 20.4a1.7 1.7 0 0 1 2.6-2.1z" fill="#fff" stroke="#000" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M14 12v4.5M18 13v3.8M21.6 14.4v2.6" fill="none" stroke="#000" stroke-width="1.1" stroke-linecap="round"/>
+</svg>
