@@ -24,6 +24,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <!-- motion only when the visitor hasn't asked for reduced motion (see case.js) -->
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
 </head>
 <body class="case">
 
@@ -101,5 +103,6 @@
     document.addEventListener("contextmenu", (e) => { if (e.target.closest(".shot")) e.preventDefault(); });
     document.addEventListener("dragstart", (e) => { if (e.target.closest(".shot")) e.preventDefault(); });
   </script>
+  <script src="case.js"></script>
 </body>
 </html>
