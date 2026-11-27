@@ -247,7 +247,7 @@ a, button, label, summary, [role="button"], .project, .contact__en .l {
 .about.is-shown .about__photo { clip-path: inset(0 0 0 0); }
 .about.is-shown .about__photo img { transform: none; }
 
-/* passport-style signature over the photo's bottom-left corner (main.js writes it on) */
+/* signature over the photo's bottom-left corner (main.js writes it on) */
 .about__photo-wrap { position: relative; }
 .sign {
   position: absolute; z-index: 2;
@@ -257,14 +257,13 @@ a, button, label, summary, [role="button"], .project, .contact__en .l {
   transform: rotate(-7deg);
   pointer-events: none;
 }
-/* the pen: thick white strokes in a mask, following the signature in writing order.
-   wider than the ink, so drawing one reveals that part of the real signature image */
-.sign__pen {
-  fill: none; stroke: #fff;
-  stroke-width: 38; stroke-linecap: round; stroke-linejoin: round;
+.sign__ink {
+  fill: none; stroke: var(--paper);
+  stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round;
   stroke-dasharray: 1; stroke-dashoffset: 1;     /* hidden until the pen writes it */
 }
-.sign.is-signed .sign__pen { stroke-dashoffset: 0; }
+.sign__ink--dot { stroke-width: 4.6; }           /* the closing pen tap */
+.sign.is-signed .sign__ink { stroke-dashoffset: 0; }
 
 /* your photo, beside the intro */
 .about__photo {

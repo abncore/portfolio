@@ -183,28 +183,27 @@ const aboutSection = document.querySelector(".about");
 const sign = document.querySelector(".sign");
 const PHOTO_DONE = 1750;   // ms until the photo has finished opening (css delay + duration)
 
-/* the signature writes itself like a pen: your real signature is an image; pen paths in a
-   mask trace it in writing order. each stroke runs at a speed set by its length, eases in as
-   the pen lands, and the pen lifts between strokes; the two dots at the end are quick taps */
-const signImage = sign && sign.querySelector("image");
-// once written, drop the mask so every speck of the real ink shows
-function finishSignature() { sign.classList.add("is-signed"); signImage.removeAttribute("mask"); }
+/* the signature writes itself like a pen: the name in one stroke, a short lift, the underline
+   flourish, then a quick tap for the closing dot. each stroke's speed follows its length and
+   eases in as the pen lands. (a stylised signature on purpose, not the real one.) */
+const finishSignature = () => sign.classList.add("is-signed");
 function writeSignature(startAt) {
   if (!sign) return;
   if (reduceMotion || !sign.animate) return finishSignature();
   let at = startAt;
-  sign.querySelectorAll(".sign__pen").forEach((path) => {
-    const len = path.getTotalLength();                    // in the signature's own pixels
-    const dot = len < 20;
-    const dur = dot ? 90 : Math.max(500, len * 1.55);
+  sign.querySelectorAll(".sign__ink").forEach((path) => {
+    const len = path.getTotalLength();
+    const dot = len < 5;
+    const dur = dot ? 80 : Math.max(450, len * 1.6);
     path.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], {
       duration: dur, delay: at, fill: "forwards",
       easing: dot ? "linear" : "cubic-bezier(.4,.05,.45,1)",
     });
-    at += dur + (dot ? 110 : 170);                        // pen lifts before the next stroke
+    at += dur + (dot ? 0 : 200);                          // pen lifts before the next stroke
   });
   setTimeout(finishSignature, at);
 }
+
 if (aboutSection) {
   if (reduceMotion) {
     writeSignature(0);
@@ -219,6 +218,13 @@ if (aboutSection) {
     }, { threshold: 0.35 }).observe(aboutSection.querySelector(".about__spread"));
   }
 }
+
+/* ---------- Email, kept out of the page source ----------
+   spam bots read raw html for "name@domain"; the address only gets put together here, in the
+   visitor's browser, so people can still click it and it opens their mail app */
+document.querySelectorAll("[data-user][data-host]").forEach((a) => {
+  a.href = "mailto:" + a.dataset.user + "@" + a.dataset.host;
+});
 
 /* ---------- Photo protection: no right-click / long-press menu or dragging on photos ---------- */
 const PROTECTED = ".shot, .about__photo";

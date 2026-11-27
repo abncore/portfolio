@@ -1,0 +1,19 @@
+# Security headers for every page. Netlify reads this file automatically
+# (they only apply on the live site, not when opening the files locally).
+#
+# Strict-Transport-Security  always https, for a year
+# X-Frame-Options            no other site may show this one inside a frame (click-jacking)
+# X-Content-Type-Options     browsers must trust the file types we send, not guess them
+# Referrer-Policy            sites you link to only learn "abaanarkl.com", never the full address
+# Permissions-Policy         no camera, mic, location or payments; motion sensors only for the
+#                            tilt effect on phones
+# Content-Security-Policy    only our own files and google fonts may load; nothing can be
+#                            embedded, and no form can post anywhere else
+
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(self), gyroscope=(self), magnetometer=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests

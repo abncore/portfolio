@@ -99,18 +99,20 @@
             <span class="about__photo-empty">your photo</span>
             <img src="assets/about/abaan.jpg" alt="abaan arakkal" onerror="this.remove()">
           </figure>
-          <!-- your signature (assets/about/signature.png). the pen paths below trace it in
-               writing order; main.js draws them as a mask so the ink appears stroke by stroke -->
-          <svg class="sign" viewBox="27 23 655 264" role="img" aria-label="signed, abaan">
+          <!-- a stylised signature (deliberately not the real, legal one), drawn as pen strokes;
+               main.js writes it on stroke by stroke. a faint ink-grain filter keeps it from looking digital -->
+          <svg class="sign" viewBox="0 0 300 130" role="img" aria-label="signed, abaan">
             <defs>
-              <mask id="sign-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="698" height="360">
-                <path class="sign__pen" pathLength="1" d="M40 245L100 205L150 168L168 150L150 160L105 178L70 160L65 130L100 92L145 95L175 120L228 38L168 248"/>
-                <path class="sign__pen" pathLength="1" d="M262 55L200 207L225 168L250 200L280 162L297 200L325 167L345 198L370 150L388 195L410 150L428 190L445 152L500 160L445 178L400 215L332 260L360 260L450 240L608 215"/>
-                <path class="sign__pen" pathLength="1" d="M633 218L637 220"/>
-                <path class="sign__pen" pathLength="1" d="M663 218L667 220"/>
-              </mask>
+              <filter id="ink" x="-5%" y="-10%" width="110%" height="120%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n"/>
+                <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
             </defs>
-            <image href="assets/about/signature.png" x="27" y="23" width="655" height="264" mask="url(#sign-mask)"/>
+            <g filter="url(#ink)">
+              <path class="sign__ink" pathLength="1" d="M18 100C34 78 54 36 70 14C74 9 77 12 75 22C72 44 70 72 72 98C62 84 40 74 30 78C44 70 74 66 92 70C100 56 112 30 110 18C108 10 98 22 96 46C94 68 94 86 100 94C108 100 120 90 116 80C113 74 106 76 108 82C116 78 124 70 132 72C122 70 116 84 120 92C124 96 132 88 134 76C133 86 134 94 140 94C146 92 150 76 158 72C150 70 142 84 146 92C150 96 158 88 160 76C159 86 160 94 166 94C170 92 172 80 174 72C176 80 174 88 174 96C178 82 186 70 194 72C200 74 198 88 200 94C204 98 214 94 224 80C232 70 244 54 250 46"/>
+              <path class="sign__ink" pathLength="1" d="M34 114C90 104 170 100 262 92C276 91 285 94 281 100C277 106 263 104 259 98"/>
+              <path class="sign__ink sign__ink--dot" pathLength="1" d="M266 58L267 59"/>
+            </g>
           </svg>
         </div>
       </div>
@@ -245,7 +247,7 @@
           <span class="l"><em>打造</em>它。</span>
         </span>
       </h2>
-      <a class="contact__mail" href="mailto:abaanabd@gmail.com" aria-label="email abaanabd@gmail.com">abaanabd <em>at</em> gmail <em>dot</em> com <span aria-hidden="true">↗</span></a>
+      <a class="contact__mail" href="#contact" data-user="abaanabd" data-host="gmail.com" aria-label="email abaanabd at gmail dot com">abaanabd <em>at</em> gmail <em>dot</em> com <span aria-hidden="true">↗</span></a>
       <!-- Hand-drawn social doodles. #scribble wobbles the lines; #scribble-boil makes them "boil" on hover -->
       <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <filter id="scribble">
